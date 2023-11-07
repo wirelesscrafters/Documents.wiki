@@ -66,7 +66,7 @@ In order to program the ESP32 using the Arduino IDE, you need to add support for
 4.2 Enter the following into the **'Additional Board Manager URLs'** field. This will add support for ESP32 boards. Then, click the **'OK'** button.
 
 ```
-https://github.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 ```
 
 <p align="center">
