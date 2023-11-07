@@ -4,7 +4,7 @@
 ## 1. Download and Install USB serial driver
 First, after connecting the ESP32 board to your computer, you need to install the USB driver to work with it. Just click the link below to download the driver.
 
-[USB driver](https://github.com/wirelesscrafters/Documents/blob/main/etc/CH341SER.EXE)
+[USB driver](https://raw.githubusercontent.com/wirelesscrafters/Documents/blob/main/etc/CH341SER.EXE)
 
 Run the executable file from downloaded.
 
