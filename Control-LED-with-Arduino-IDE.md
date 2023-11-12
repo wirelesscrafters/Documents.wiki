@@ -1,6 +1,6 @@
 # Example code for control LED
 
-To control the power LED and run LED status, you need to define pinout number 2 for the power LED and 3 for the run LED.
+To control the LED status, you need to define digital pinout IO12 for the run LED.
 
 ```C++
 // define led according to pin diagram
